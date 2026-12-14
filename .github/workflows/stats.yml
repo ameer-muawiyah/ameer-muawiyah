@@ -17,22 +17,20 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with:
-          token: ${{ secrets.PAT_TOKEN }}
 
       - name: Generate stats card
         uses: readme-tools/github-readme-stats-action@v1
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&theme=tokyonight&show_icons=true&hide_border=true&count_private=true
+          options: username=${{ github.repository_owner }}&theme=tokyonight&show_icons=true&hide_border=true&bg_color=1a1b27
           path: profile/stats.svg
-          token: ${{ secrets.PAT_TOKEN }}
+          token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate languages card
         uses: readme-tools/github-readme-stats-action@v1
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&theme=tokyonight&show_icons=true&hide_border=true
+          options: username=${{ github.repository_owner }}&theme=tokyonight&show_icons=true&hide_border=true&bg_color=1a1b27&layout=compact
           path: profile/langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
