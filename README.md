@@ -14,7 +14,7 @@
 <a href="mailto:muawiyahameer11@gmail.com">
   <img src="https://img.shields.io/badge/Email-muawiyahameer11%40gmail.com-24283b?style=for-the-badge&logo=gmail&logoColor=7aa2f7" alt="Email" />
 </a>
-<img src="https://komarev.com/ghpvc/?username=ameer-muawiyah&style=for-the-badge&color=24283b&label=Profile+Views" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/ameer-muawiyah?style=for-the-badge&logo=github&label=Followers&color=24283b&logoColor=7aa2f7" alt="GitHub followers" />
 
 </div>
 
@@ -24,18 +24,18 @@
 
 Computer Science undergraduate at **UET Peshawar** (3rd semester) building toward **data analysis, data science, and AI/ML**. I work end to end: cleaning and querying data with Python and SQL, visualising it in dashboards, and now building retrieval-augmented generation pipelines and multi-agent systems on top of it.
 
-- 🎓 Three IBM Professional Certificates completed in December 2026
+- 🎓 Three IBM Professional Certificates: Data Analyst, Data Science, RAG & Agentic AI
 - 🔭 Currently building **AgriGrid**, a smart-agriculture platform, with a local LLM (Ollama + Qwen3) powering its forecast explainer
 - 🌱 Deepening RAG, LangGraph agents, and applied machine learning
 - 📍 Peshawar, Pakistan
 
 ## 🎓 Certifications
 
-| Certificate | Issuer | Issued |
-|---|---|---|
-| [IBM RAG and Agentic AI Professional Certificate](https://coursera.org/verify/professional-cert/BU6WXZZTRGFI) | IBM · Coursera | Dec 2026 |
-| [IBM Data Science Professional Certificate](https://coursera.org/verify/professional-cert/R7FYQRZQ44OH) | IBM · Coursera | Dec 2026 |
-| [IBM Data Analyst Professional Certificate](https://coursera.org/verify/professional-cert/DE8J64BA2PYE) | IBM · Coursera | Dec 2026 |
+| Certificate | Issuer |
+|---|---|
+| [IBM RAG and Agentic AI Professional Certificate](https://coursera.org/verify/professional-cert/BU6WXZZTRGFI) | IBM · Coursera |
+| [IBM Data Science Professional Certificate](https://coursera.org/verify/professional-cert/R7FYQRZQ44OH) | IBM · Coursera |
+| [IBM Data Analyst Professional Certificate](https://coursera.org/verify/professional-cert/DE8J64BA2PYE) | IBM · Coursera |
 
 ## 🛠️ Toolkit
 
@@ -77,16 +77,9 @@ Computer Science undergraduate at **UET Peshawar** (3rd semester) building towar
 
 <div align="center">
 
-<img src="./profile/stats.svg" height="165" alt="GitHub Stats" />
-<img src="./profile/langs.svg" height="165" alt="Top Languages" />
+<img src="./profile/langs.svg" height="180" alt="Top Languages" />
 
-<img src="https://streak-stats.demolab.com/?user=ameer-muawiyah&theme=tokyonight&hide_border=true&background=1a1b27" alt="Contribution streak" />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./dist/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./dist/snake.svg" />
-  <img alt="Contribution snake" src="./dist/snake.svg" />
-</picture>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ameer-muawiyah&theme=tokyo-night&hide_border=true&bg_color=1a1b27&color=7aa2f7&line=7aa2f7&point=a9b1d6&area=true" alt="Contribution activity graph" />
 
 </div>
 
