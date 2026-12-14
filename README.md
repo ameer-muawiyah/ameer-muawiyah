@@ -79,7 +79,7 @@ Computer Science undergraduate at **UET Peshawar** (3rd semester) building towar
 
 <img src="./profile/langs.svg" height="180" alt="Top Languages" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ameer-muawiyah&theme=tokyo-night&hide_border=true&bg_color=1a1b27&color=7aa2f7&line=7aa2f7&point=a9b1d6&area=true" alt="Contribution activity graph" />
+<img src="https://github-profile-trophy.vercel.app/?username=ameer-muawiyah&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=8" alt="GitHub trophies" />
 
 </div>
 
